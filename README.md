@@ -9,7 +9,9 @@ This project demonstrates an end-to-end business intelligence solution, from aut
 
 ## Download the Interactive Power BI Report
 
-[Download the Power BI Workbook (.pbix)](powerbi/Virginia%20Population%20and%20Demographic%20Explorer.pbix)
+
+[Download the Power BI Workbook (.pbix)](powerbi/Virginia%20Population%20%26%20Demographic%20Explorer.pbix)
+
 
 ### Getting Started
 
