@@ -6,6 +6,37 @@ An interactive Power BI analytics solution designed to explore, compare, and vis
 
 This project demonstrates an end-to-end business intelligence solution, from automated API data acquisition and transformation to dimensional modeling, advanced DAX calculations, and interactive geospatial visualization.
 
+
+## Download the Interactive Power BI Report
+
+[Download the Power BI Workbook (.pbix)](powerbi/Virginia%20Population%20and%20Demographic%20Explorer.pbix)
+
+### Getting Started
+
+1. Download the Power BI workbook using the link above.
+2. Open the file in Microsoft Power BI Desktop.
+3. Explore the five interactive report pages using the integrated navigation buttons.
+4. Use the reporting year and demographic metric selectors to explore the data.
+
+The workbook includes imported Census data, allowing users to explore the report without obtaining an API key or refreshing the dataset.
+
+### Refreshing the Data
+
+To refresh the underlying Census data:
+
+1. Obtain a free Census API key at:
+   https://api.census.gov/data/key_signup.html
+2. Open the workbook in Power BI Desktop.
+3. Navigate to File > Options and settings > Data source settings.
+4. Configure the Census API connection using Web API authentication and your personal API key.
+5. Select Refresh.
+
+API credentials are managed separately through Power BI's credential management system rather than hardcoded into the Power Query source code.
+
+ArcGIS map functionality requires an internet connection and may be subject to organizational security settings.
+
+The workbook is provided for educational, demonstration, and professional portfolio purposes.
+
 ## Key Features
 
 - Direct integration with the U.S. Census Bureau API
